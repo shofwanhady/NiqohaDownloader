@@ -1,0 +1,25 @@
+Niqoha Downloader — Freeware End-User License Agreement (EULA)
+Copyright (c) 2026 Niqoha. All Rights Reserved.
+
+1. GRANT OF LICENSE
+You are granted a free, non-exclusive, non-transferable, revocable license to download and use the compiled Niqoha Downloader binary ("Software") for personal, non-commercial use.
+
+2. RESTRICTIONS
+Except where expressly permitted by applicable law or by the separate licenses of bundled third-party tools:
+- You may not sell, rent, lease, sublicense, or redistribute the Software as your own product or bundle it inside paid software or installers without prior written permission from the copyright holder.
+- You may not decompile, reverse engineer, or extract proprietary application logic or branding assets from the compiled binary.
+
+3. USER RESPONSIBILITY & LAWFUL USE
+Niqoha Downloader is a general-purpose desktop utility. You are solely responsible for how you use this Software and for ensuring that all downloads, clips, audio extractions, or subtitles comply with:
+- Applicable copyright and intellectual property laws in your jurisdiction; and
+- The Terms of Service of any third-party platform or website you access.
+The author does not host media files, bypass DRM/paywalls, or endorse copyright infringement.
+
+4. THIRD-PARTY COMPONENTS
+This Software invokes standalone bundled third-party components (`yt-dlp` and `FFmpeg`) as separate external processes. Those components remain governed by their respective open-source licenses—including GNU GPL v3 for FFmpeg builds and The Unlicense for yt-dlp—as detailed in `THIRD_PARTY_LICENSES.md`.
+
+5. DISCLAIMER OF WARRANTY ("AS IS")
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. YOU ASSUME ALL RISKS ASSOCIATED WITH DOWNLOADING, INSTALLING, AND RUNNING THE SOFTWARE.
+
+6. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF DATA, DEVICE ISSUES, OR ACCOUNT/LEGAL CLAIMS) ARISING IN ANY WAY OUT OF THE USE OR INABILITY TO USE THIS SOFTWARE.
